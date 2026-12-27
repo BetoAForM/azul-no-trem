@@ -1,0 +1,8 @@
+{
+  "name": "Azul no Trem",
+  "description": "Tema azul com imagem de fundo",
+  "preview": "preview.jpg",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini"
+}

@@ -1,0 +1,7 @@
+.Root__top-container,
+.Root__main-view {
+  background-image: url("https://raw.githubusercontent.com/BetoAForM/azul-no-trem/main/background.jpg");
+  background-size: cover;
+  background-position: center;
+}
+}
